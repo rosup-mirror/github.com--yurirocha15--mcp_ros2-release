@@ -30,7 +30,7 @@ tracks:
   lyrical:
     actions: *id001
     devel_branch: main
-    last_version: 0.1.0
+    last_version: 0.1.1
     name: upstream
     patches: null
     release_inc: '1'
